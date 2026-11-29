@@ -19,11 +19,11 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/Tools-407%2B-2b6cb0?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Stars-160-6b46c1?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Stars-161-6b46c1?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/github/followers/cognis-digital?style=for-the-badge&label=Followers&color=5a3fb0&logo=github"/>
 <a href="https://github.com/cognis-digital/c2detect"><img src="https://img.shields.io/badge/Flagship-c2detect%20%E2%AD%9042-c0392b?style=for-the-badge"/></a>
 
-**407** self-hostable, MCP-native tools · **160** stars · flagship **[c2detect](https://github.com/cognis-digital/c2detect)** (⭐42)
+**407** self-hostable, MCP-native tools · **161** stars · flagship **[c2detect](https://github.com/cognis-digital/c2detect)** (⭐42)
 
 </div>
 
@@ -50,6 +50,7 @@ We don't run ads and we don't cold-sell. The work is the marketing: single-purpo
 | **[c2detect](https://github.com/cognis-digital/c2detect)** ⭐42 | C2 server fingerprinter — Cobalt Strike, Sliver, Mythic, Havoc, Brute Ratel |
 | **[packpeek](https://github.com/cognis-digital/packpeek)** ⭐5 | Static packer/loader fingerprinter (C) — UPX/ASPack/Themida/MPRESS/VMProtect + entropy; emits YARA + SARIF. JSON out, CI-tested. |
 | **[yararun](https://github.com/cognis-digital/yararun)** ⭐1 | Run simple YARA-style string/regex rules over a directory |
+| **[binhunt](https://github.com/cognis-digital/binhunt)** ⭐1 | Game/desktop binary integrity scanner that fingerprints executables, detects common packers/obfuscators, and diffs against a known-good baseline to catch tampering. |
 
 ### 🔧 Firmware · hardware · ICS/OT · RF
 
