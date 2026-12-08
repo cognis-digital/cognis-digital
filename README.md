@@ -19,11 +19,11 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/Tools-407%2B-2b6cb0?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Stars-171-6b46c1?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Stars-174-6b46c1?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/github/followers/cognis-digital?style=for-the-badge&label=Followers&color=5a3fb0&logo=github"/>
 <a href="https://github.com/cognis-digital/c2detect"><img src="https://img.shields.io/badge/Flagship-c2detect%20%E2%AD%9042-c0392b?style=for-the-badge"/></a>
 
-**407** self-hostable, MCP-native tools · **171** stars · flagship **[c2detect](https://github.com/cognis-digital/c2detect)** (⭐42)
+**407** self-hostable, MCP-native tools · **174** stars · flagship **[c2detect](https://github.com/cognis-digital/c2detect)** (⭐42)
 
 </div>
 
@@ -71,8 +71,8 @@ We don't run ads and we don't cold-sell. The work is the marketing: single-purpo
 | **[frontline-drones](https://github.com/cognis-digital/frontline-drones)** ⭐4 | Descriptive, citation-grade catalog of frontline & commercial drones + the open autonomy ecosystem (PX4/ArduPilot/MAVLink) and NVIDIA's open Hugging Face robotics/perception models. MIT (code) / CC BY 4.0 (data). |
 | **[adsbwatch](https://github.com/cognis-digital/adsbwatch)** ⭐4 | Analyze an ADS-B feed/CSV for anomalies: callsign spoofing, squawk 7500/7600/7700, and unusual loiter patterns. |
 | **[spoofwatch](https://github.com/cognis-digital/spoofwatch)** ⭐3 | Detect & map GPS/GNSS jamming & spoofing from ADS-B/AIS position feeds — zero-dependency, offline. Cognis Digital. |
+| **[geopulse](https://github.com/cognis-digital/geopulse)** ⭐1 | Open situational-awareness data engine: real public feeds (quakes/fires/weather/volcanoes/disasters/ADS-B/space-weather/tsunami/OSINT) exported into ATAK and Google Earth formats. Defensive SA only. |
 | **[scryer](https://github.com/cognis-digital/scryer)** ⭐1 | Multi-domain ISR sensor fusion for counternarcotics (non-kinetic) — EO/IR+radar+AIS+ADS-B track fusion, dark-contact cross-cue, coverage cost modeling, GeoJSON. Self-hosted, verified metrics. |
-| **[fpv-strike-drone](https://github.com/cognis-digital/fpv-strike-drone)** ⭐1 | FPV Strike Drone — first-person drone flight & strike sim. |
 
 ### 🛰️ OSINT &amp; all-source intelligence
 
@@ -87,8 +87,8 @@ We don't run ads and we don't cold-sell. The work is the marketing: single-purpo
 
 | Tool | What it does |
 | --- | --- |
-| **[stigsentry](https://github.com/cognis-digital/stigsentry)** ⭐2 | DISA STIG checker + NIST 800-53 RMF mapper + POAM emitter |
-| **[comint-osquery](https://github.com/cognis-digital/comint-osquery)** ⭐2 | DISA STIG-aligned osquery configs + RMF mapper |
+| **[stigsentry](https://github.com/cognis-digital/stigsentry)** ⭐3 | DISA STIG checker + NIST 800-53 RMF mapper + POAM emitter |
+| **[comint-osquery](https://github.com/cognis-digital/comint-osquery)** ⭐3 | DISA STIG-aligned osquery configs + RMF mapper |
 | **[compliance-atlas](https://github.com/cognis-digital/compliance-atlas)** ⭐2 | Condensed, cross-walked reference for SOC2, ISO 27001, NIST CSF/800-53/800-171, CMMC, GDPR, CCPA, HIPAA, PCI DSS, EU AI Act |
 | **[grcforge](https://github.com/cognis-digital/grcforge)** ⭐1 | GRC control crosswalk engine (NIST 800-53 / CIS / SOC 2) + gap analysis |
 | **[oscalkit](https://github.com/cognis-digital/oscalkit)** ⭐1 | OSCAL compliance-as-code — validate, convert & diff control coverage for catalogs, profiles, component definitions & SSPs |
