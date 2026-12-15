@@ -19,11 +19,11 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/Tools-407%2B-2b6cb0?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Stars-177-6b46c1?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Stars-172-6b46c1?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/github/followers/cognis-digital?style=for-the-badge&label=Followers&color=5a3fb0&logo=github"/>
 <a href="https://github.com/cognis-digital/c2detect"><img src="https://img.shields.io/badge/Flagship-c2detect%20%E2%AD%9042-c0392b?style=for-the-badge"/></a>
 
-**407** self-hostable, MCP-native tools · **177** stars · flagship **[c2detect](https://github.com/cognis-digital/c2detect)** (⭐42)
+**407** self-hostable, MCP-native tools · **172** stars · flagship **[c2detect](https://github.com/cognis-digital/c2detect)** (⭐42)
 
 </div>
 
@@ -57,11 +57,11 @@ We don't run ads and we don't cold-sell. The work is the marketing: single-purpo
 | Tool | What it does |
 | --- | --- |
 | **[acqnav](https://github.com/cognis-digital/acqnav)** ⭐2 | Defense Acquisition Navigator — open, self-hostable software for DoD acquisition & program management: pathway recommender, transparent transition-probability scoring, TRL/MRL readiness, color-of-money, JCIDS alignment, milestone gates, pilot-to-program planning. |
-| **[wavewatch](https://github.com/cognis-digital/wavewatch)** ⭐2 | Offline RF signal reconnaissance & triage from capture files — detect, fingerprint & classify emitters (drone/Wi-Fi/BLE/GNSS) without demod. Defensive, zero-dependency, CLI + MCP. |
-| **[sbomb](https://github.com/cognis-digital/sbomb)** ⭐2 | Generate a CycloneDX SBOM directly from an unpacked firmware root filesystem and flag components with known CVEs and EOL kernels. |
 | **[canzap](https://github.com/cognis-digital/canzap)** ⭐2 | Replay, fuzz, and assert on CAN bus traffic from a .pcap or SocketCAN interface with a tiny YAML DSL. |
-| **[entroc](https://github.com/cognis-digital/entroc)** ⭐1 | Windowed Shannon-entropy scanner (C) — flags packed/encrypted/embedded-key regions. JSON out, CI-tested. |
+| **[wavewatch](https://github.com/cognis-digital/wavewatch)** ⭐1 | Offline RF signal reconnaissance & triage from capture files — detect, fingerprint & classify emitters (drone/Wi-Fi/BLE/GNSS) without demod. Defensive, zero-dependency, CLI + MCP. |
 | **[otaverify](https://github.com/cognis-digital/otaverify)** ⭐1 | Validate OTA update packages end-to-end: signature chains, rollback protection, anti-downgrade counters, and delta-patch integrity. |
+| **[blescope](https://github.com/cognis-digital/blescope)** ⭐1 | Sniff and decode BLE GATT traffic, fingerprint device profiles, and assert on insecure pairing/characteristics in CI against a capture. |
+| **[keyhound](https://github.com/cognis-digital/keyhound)** ⭐1 | Scan firmware blobs and filesystem dumps for hardcoded private keys, API tokens, default creds, and weak RSA/ECC material. |
 
 ### 🪖 Defense · national security · geoint
 
@@ -69,10 +69,10 @@ We don't run ads and we don't cold-sell. The work is the marketing: single-purpo
 | --- | --- |
 | **[awesome-drone-warfare-osint](https://github.com/cognis-digital/awesome-drone-warfare-osint)** ⭐21 | Citation-grade OSINT dataset: 8,300+ foreign components across 195+ drone & missile platforms, with cited effectiveness/EW/counter-UAS statistics. MIT (code) / CC BY 4.0 (data). |
 | **[frontline-drones](https://github.com/cognis-digital/frontline-drones)** ⭐4 | Descriptive, citation-grade catalog of frontline & commercial drones + the open autonomy ecosystem (PX4/ArduPilot/MAVLink) and NVIDIA's open Hugging Face robotics/perception models. MIT (code) / CC BY 4.0 (data). |
-| **[adsbwatch](https://github.com/cognis-digital/adsbwatch)** ⭐4 | Analyze an ADS-B feed/CSV for anomalies: callsign spoofing, squawk 7500/7600/7700, and unusual loiter patterns. |
-| **[spoofwatch](https://github.com/cognis-digital/spoofwatch)** ⭐3 | Detect & map GPS/GNSS jamming & spoofing from ADS-B/AIS position feeds — zero-dependency, offline. Cognis Digital. |
+| **[adsbwatch](https://github.com/cognis-digital/adsbwatch)** ⭐3 | Analyze an ADS-B feed/CSV for anomalies: callsign spoofing, squawk 7500/7600/7700, and unusual loiter patterns. |
+| **[spoofwatch](https://github.com/cognis-digital/spoofwatch)** ⭐2 | Detect & map GPS/GNSS jamming & spoofing from ADS-B/AIS position feeds — zero-dependency, offline. Cognis Digital. |
+| **[locateanything](https://github.com/cognis-digital/locateanything)** ⭐2 | Infer where a photo was taken using a local uncensored vision + reasoning model (OSINT/geoint, 100% local) |
 | **[geopulse](https://github.com/cognis-digital/geopulse)** ⭐1 | Open situational-awareness data engine: real public feeds (quakes/fires/weather/volcanoes/disasters/ADS-B/space-weather/tsunami/OSINT) exported into ATAK and Google Earth formats. Defensive SA only. |
-| **[scryer](https://github.com/cognis-digital/scryer)** ⭐1 | Multi-domain ISR sensor fusion for counternarcotics (non-kinetic) — EO/IR+radar+AIS+ADS-B track fusion, dark-contact cross-cue, coverage cost modeling, GeoJSON. Self-hosted, verified metrics. |
 
 ### 🛰️ OSINT &amp; all-source intelligence
 
@@ -100,7 +100,6 @@ We don't run ads and we don't cold-sell. The work is the marketing: single-purpo
 | --- | --- |
 | **[rootsentry](https://github.com/cognis-digital/rootsentry)** ⭐1 | Mobile runtime-integrity detection: root/jailbreak/emulator/hook/tamper indicators with a scored posture verdict (RASP-style, zero deps). |
 | **[apkprobe](https://github.com/cognis-digital/apkprobe)** ⭐1 | Android APK static security analyzer — MASTG-aligned, from-scratch binary-AXML decoder, zero dependencies. |
-| **[trackblock](https://github.com/cognis-digital/trackblock)** ⭐1 | Family phone stalkerware audit — MVT-class iOS/Android forensics |
 
 ### 🤖 Agent, MCP &amp; AI security
 
@@ -111,6 +110,7 @@ We don't run ads and we don't cold-sell. The work is the marketing: single-purpo
 | **[shrike](https://github.com/cognis-digital/shrike)** ⭐1 | The autonomous security agent for your AI stack — finds the vulns in your MCP servers & agent tools AND writes the fixes, on a local model. |
 | **[trialwatch](https://github.com/cognis-digital/trialwatch)** ⭐1 | Query, diff, and monitor ClinicalTrials.gov records, alerting on status, enrollment, or result changes. |
 | **[spendwatch](https://github.com/cognis-digital/spendwatch)** ⭐1 | Multi-provider LLM usage, cost & rate-limit meter with budget guards — Anthropic/OpenAI/OpenRouter/local, TUI + MCP + CI exit codes. Zero-dependency. |
+| **[promptlint](https://github.com/cognis-digital/promptlint)** ⭐1 | Lint, version, and test prompts as code with a CI gate |
 
 <!-- cognis:featured:end -->
 
